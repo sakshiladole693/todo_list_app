@@ -1,0 +1,36 @@
+name: todo_list
+description: "A new Flutter project."
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path: ^1.9.1
+  intl: ^0.20.2
+  sqflite: ^2.4.2
+  svg_flutter: ^0.0.1
+  google_fonts: ^6.3.1
+  dropdown_button2: ^2.3.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/svgs/delete.svg
+    - assets/svgs/img.svg
+    - assets/svgs/edit.svg
+    - assets/svgs/celender.svg
+    - assets/svgs/add_fab.svg
+    - assets/svgs/todo.svg
+    - assets/images/toDo1.png
+    - assets/images/toDo2.png
+    - assets/images/toDo3.png
+    - assets/images/toDo4.png
